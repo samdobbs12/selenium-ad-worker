@@ -1,0 +1,9 @@
+facebook-sdk
+pandas
+boto3
+python-dotenv
+mysql-connector-python
+requests
+selenium
+webdriver-manager
+pillow
